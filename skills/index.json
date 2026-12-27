@@ -7,6 +7,7 @@
         "SKILL.md",
         "references/agents-installation.md",
         "references/configure-agents.md",
+        "references/document-cli.md",
         "scripts/change_provider_model_opencode.sh"
       ]
     },
