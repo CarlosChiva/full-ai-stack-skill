@@ -41,7 +41,9 @@ After to install agents, now you have to configure which provider and model are 
 
 [configure-agents.md](references/configure-agents.md)
 
-
+## THIRD STEP INSTALL TOOLS
+Download and install extra tools to:
+- Documentation [documentation-tool](references/document-cli.md)
 
 ## TIRD STEP SKILLS INSTALLATION
 
